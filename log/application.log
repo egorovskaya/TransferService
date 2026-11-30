@@ -1,0 +1,177 @@
+{"@timestamp":"2026-11-30T10:32:52.249+03:00","@version":"1","message":"Starting TransferServiceTest using Java 21.0.1 with PID 20144 (started by X in C:\\Users\\X\\IdeaProjects\\TransferService)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:32:52.269+03:00","@version":"1","message":"No active profile set, falling back to 1 default profile: \"default\"","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:32:52.568+03:00","@version":"1","message":"HV000001: Hibernate Validator 9.1.3.Final","logger_name":"org.hibernate.validator.internal.util.Version","thread_name":"background-preinit","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:32:53.991+03:00","@version":"1","message":"Initializing Spring TestDispatcherServlet ''","logger_name":"org.springframework.boot.test.mock.web.SpringBootMockServletContext","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:32:53.992+03:00","@version":"1","message":"Initializing Servlet ''","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:32:54.004+03:00","@version":"1","message":"Exposing 1 endpoint beneath base path '/actuator'","logger_name":"org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:32:54.020+03:00","@version":"1","message":"Completed initialization in 27 ms","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:32:54.084+03:00","@version":"1","message":"Started TransferServiceTest in 2.55 seconds (process running for 4.025)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:23.572+03:00","@version":"1","message":"Starting TransferServiceTest using Java 21.0.1 with PID 16360 (started by X in C:\\Users\\X\\IdeaProjects\\TransferService)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:23.582+03:00","@version":"1","message":"No active profile set, falling back to 1 default profile: \"default\"","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:23.819+03:00","@version":"1","message":"HV000001: Hibernate Validator 9.1.3.Final","logger_name":"org.hibernate.validator.internal.util.Version","thread_name":"background-preinit","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:25.217+03:00","@version":"1","message":"Initializing Spring TestDispatcherServlet ''","logger_name":"org.springframework.boot.test.mock.web.SpringBootMockServletContext","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:25.218+03:00","@version":"1","message":"Initializing Servlet ''","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:25.227+03:00","@version":"1","message":"Exposing 1 endpoint beneath base path '/actuator'","logger_name":"org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:25.238+03:00","@version":"1","message":"Completed initialization in 20 ms","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:25.300+03:00","@version":"1","message":"Started TransferServiceTest in 2.322 seconds (process running for 3.573)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:38:26.045+03:00","@version":"1","message":"TRANSFER_SUCCESS OperationId=1 Code=1111","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:26.146+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:26.159+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:26.166+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:26.174+03:00","@version":"1","message":"TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:26.185+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:38:26.194+03:00","@version":"1","message":"TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:12.920+03:00","@version":"1","message":"Starting TransferServiceTest using Java 21.0.1 with PID 15688 (started by X in C:\\Users\\X\\IdeaProjects\\TransferService)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:12.928+03:00","@version":"1","message":"No active profile set, falling back to 1 default profile: \"default\"","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:13.137+03:00","@version":"1","message":"HV000001: Hibernate Validator 9.1.3.Final","logger_name":"org.hibernate.validator.internal.util.Version","thread_name":"background-preinit","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:14.472+03:00","@version":"1","message":"Initializing Spring TestDispatcherServlet ''","logger_name":"org.springframework.boot.test.mock.web.SpringBootMockServletContext","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:14.473+03:00","@version":"1","message":"Initializing Servlet ''","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:14.483+03:00","@version":"1","message":"Exposing 1 endpoint beneath base path '/actuator'","logger_name":"org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:14.492+03:00","@version":"1","message":"Completed initialization in 19 ms","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:14.542+03:00","@version":"1","message":"Started TransferServiceTest in 2.177 seconds (process running for 3.402)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T10:39:15.312+03:00","@version":"1","message":"TRANSFER_SUCCESS OperationId=1 Code=1111","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:15.410+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:15.423+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:15.431+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:15.440+03:00","@version":"1","message":"TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:15.451+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T10:39:15.459+03:00","@version":"1","message":"TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:50.6096499+03:00","@version":"1","message":"Starting TransferServiceTest using Java 21.0.1 with PID 6460 (started by X in C:\\Users\\X\\IdeaProjects\\TransferService)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:50.6189497+03:00","@version":"1","message":"No active profile set, falling back to 1 default profile: \"default\"","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:50.8245415+03:00","@version":"1","message":"HV000001: Hibernate Validator 9.1.3.Final","logger_name":"org.hibernate.validator.internal.util.Version","thread_name":"background-preinit","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:52.1050699+03:00","@version":"1","message":"Initializing Spring TestDispatcherServlet ''","logger_name":"org.springframework.boot.test.mock.web.SpringBootMockServletContext","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:52.1060674+03:00","@version":"1","message":"Initializing Servlet ''","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:52.1167305+03:00","@version":"1","message":"Exposing 1 endpoint beneath base path '/actuator'","logger_name":"org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:52.1257317+03:00","@version":"1","message":"Completed initialization in 19 ms","logger_name":"org.springframework.test.web.servlet.TestDispatcherServlet","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:52.1903704+03:00","@version":"1","message":"Started TransferServiceTest in 2.119 seconds (process running for 3.613)","logger_name":"ru.netology.TransferService.TransferServiceTest","thread_name":"main","level":"INFO","level_value":20000,"tags":["COMMONS-LOGGING"]}
+{"@timestamp":"2026-11-30T14:01:52.9382733+03:00","@version":"1","message":"TRANSFER_SUCCESS OperationId=1 Code=1111","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:53.0378437+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:53.053827+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:53.0626993+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:53.0697379+03:00","@version":"1","message":"TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:53.0790758+03:00","@version":"1","message":"TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+{"@timestamp":"2026-11-30T14:01:53.0862121+03:00","@version":"1","message":"TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения","logger_name":"ru.netology.TransferService.TransferController","thread_name":"main","level":"INFO","level_value":20000}
+2026-11-30 14:05:53 [main] INFO  r.n.T.TransferServiceTest - Starting TransferServiceTest using Java 21.0.1 with PID 16288 (started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 14:05:53 [main] INFO  r.n.T.TransferServiceTest - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 14:05:53 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 14:05:54 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-11-30 14:05:54 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-11-30 14:05:54 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 14:05:54 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 20 ms
+2026-11-30 14:05:54 [main] INFO  r.n.T.TransferServiceTest - Started TransferServiceTest in 2.082 seconds (process running for 3.135)
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS OperationId=1 Code=1111
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0
+2026-11-30 14:05:55 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения
+2026-11-30 14:06:10 [restartedMain] INFO  r.n.TransferService.TransferService - Starting TransferService using Java 21.0.1 with PID 21040 (C:\Users\X\IdeaProjects\TransferService\target\classes started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 14:06:11 [restartedMain] INFO  r.n.TransferService.TransferService - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 14:06:11 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-30 14:06:11 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-30 14:06:11 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 14:06:12 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-11-30 14:06:12 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-30 14:06:12 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-11-30 14:06:12 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-30 14:06:12 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1243 ms
+2026-11-30 14:06:12 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 14:06:13 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-11-30 14:06:13 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-11-30 14:06:13 [restartedMain] INFO  r.n.TransferService.TransferService - Started TransferService in 2.667 seconds (process running for 3.14)
+2026-11-30 14:08:55 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-30 14:08:55 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-11-30 14:10:46 [main] INFO  r.n.T.TransferServiceTest - Starting TransferServiceTest using Java 21.0.1 with PID 17684 (started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 14:10:46 [main] INFO  r.n.T.TransferServiceTest - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 14:10:47 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 14:10:48 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-11-30 14:10:48 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-11-30 14:10:48 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 14:10:48 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 19 ms
+2026-11-30 14:10:48 [main] INFO  r.n.T.TransferServiceTest - Started TransferServiceTest in 2.109 seconds (process running for 3.192)
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS OperationId=1 Code=1111
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0
+2026-11-30 14:10:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения
+2026-11-30 14:14:43 [main] INFO  r.n.T.TransferServiceTest - Starting TransferServiceTest using Java 21.0.1 with PID 2320 (started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 14:14:43 [main] INFO  r.n.T.TransferServiceTest - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 14:14:43 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 14:14:45 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-11-30 14:14:45 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-11-30 14:14:45 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 14:14:45 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 21 ms
+2026-11-30 14:14:45 [main] INFO  r.n.T.TransferServiceTest - Started TransferServiceTest in 2.254 seconds (process running for 3.356)
+2026-11-30 14:14:45 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS OperationId=1 Code=1111
+2026-11-30 14:14:46 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты
+2026-11-30 14:14:46 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя
+2026-11-30 14:14:46 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты
+2026-11-30 14:14:46 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0
+2026-11-30 14:14:46 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0
+2026-11-30 14:14:46 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения
+2026-11-30 20:11:32 [restartedMain] INFO  r.n.TransferService.TransferService - Starting TransferService using Java 21.0.1 with PID 9624 (C:\Users\X\IdeaProjects\TransferService\target\classes started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 20:11:32 [restartedMain] INFO  r.n.TransferService.TransferService - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 20:11:32 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-30 20:11:32 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-30 20:11:32 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 20:11:34 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-11-30 20:11:34 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-30 20:11:34 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-11-30 20:11:34 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-30 20:11:34 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1447 ms
+2026-11-30 20:11:34 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 20:11:35 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-11-30 20:11:35 [restartedMain] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-11-30 20:11:35 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-30 20:11:35 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-11-30 20:13:31 [restartedMain] INFO  r.n.TransferService.TransferService - Starting TransferService using Java 21.0.1 with PID 8696 (C:\Users\X\IdeaProjects\TransferService\target\classes started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 20:13:31 [restartedMain] INFO  r.n.TransferService.TransferService - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 20:13:31 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-30 20:13:31 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-30 20:13:32 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 20:13:33 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-11-30 20:13:33 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-30 20:13:33 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-11-30 20:13:33 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-30 20:13:33 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1238 ms
+2026-11-30 20:13:33 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 20:13:33 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-11-30 20:13:33 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-11-30 20:13:33 [restartedMain] INFO  r.n.TransferService.TransferService - Started TransferService in 2.648 seconds (process running for 3.128)
+2026-11-30 20:20:41 [http-nio-8080-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-30 20:20:41 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-11-30 20:20:41 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-11-30 20:20:42 [http-nio-8080-exec-3] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.]
+2026-11-30 20:22:46 [main] INFO  r.n.T.TransferServiceTest - Starting TransferServiceTest using Java 21.0.1 with PID 9720 (started by X in C:\Users\X\IdeaProjects\TransferService)
+2026-11-30 20:22:46 [main] INFO  r.n.T.TransferServiceTest - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 20:22:46 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.3.Final
+2026-11-30 20:22:48 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-11-30 20:22:48 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-11-30 20:22:48 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-11-30 20:22:48 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 24 ms
+2026-11-30 20:22:48 [main] INFO  r.n.T.TransferServiceTest - Started TransferServiceTest in 2.482 seconds (process running for 4.164)
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS OperationId=1 Code=1111
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0 Message=CVC2 / CVV2 обязателен для вашей карты
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5 Amount=11.0 Message=Неправильный номер карты получателя
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1 CardTo=5555666677778888 Amount=11.0 Message=Неправильный номер Вашей карты
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_SUCCESS CardFrom=1111222233334444 CardTo=5555666677778888 Amount=11.0
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL CardFrom=1111222233334444 CardTo=5555666677778888 Amount=-100.0 Message=Сумма перевода должна быть больше 0
+2026-11-30 20:22:49 [main] INFO  r.n.T.TransferController - TRANSFER_FAIL OperationId=1 Code=2 Message=Неправильный код подтверждения
